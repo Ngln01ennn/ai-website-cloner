@@ -1,0 +1,90 @@
+name: My first clone
+description: You finished your first website clone with this template. Tell us how it went.
+title: "[First clone]: "
+labels: ["first-clone"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Congratulations on your first clone! This takes about a minute.
+
+        Each report counts toward the goal of 100 people finishing their first clone with this template, and your answers show what to make easier for the next person. This issue is public: don't paste API keys, passwords or private links.
+
+  - type: input
+    id: site
+    attributes:
+      label: Which website did you clone?
+      description: A URL, or a short description if you'd rather not share it. Only sites you own or are allowed to copy.
+      placeholder: https://example.com
+    validations:
+      required: true
+
+  - type: dropdown
+    id: first-clone
+    attributes:
+      label: Is this your first website clone with this template?
+      options:
+        - "Yes, my first one"
+        - "No, I've cloned with it before"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Which AI coding agent did you use?
+      options:
+        - Claude Code
+        - Codex CLI
+        - Cursor
+        - OpenCode
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+
+  - type: dropdown
+    id: setup-time
+    attributes:
+      label: How long did it take, from opening the README to a working clone?
+      options:
+        - Under 30 minutes
+        - 30 to 60 minutes
+        - 1 to 3 hours
+        - More than 3 hours
+    validations:
+      required: true
+
+  - type: textarea
+    id: result
+    attributes:
+      label: Screenshot or link
+      description: Paste a screenshot of your clone running at localhost:3000, or a link to it. Optional, but it helps others see what's possible.
+
+  - type: textarea
+    id: hardest
+    attributes:
+      label: What was the hardest part?
+      description: Optional. Which step took longest or almost made you give up?
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirm
+      options:
+        - label: I finished a working clone (it runs with `npm run dev`).
+          required: true
+        - label: I own this website or I'm allowed to copy it.
+          required: true
+        - label: It's OK to count this report and mention my GitHub username as one of the first clones.
+          required: false
