@@ -12,10 +12,10 @@ own copies.
 ## Reporting a vulnerability
 
 Please do not disclose vulnerability details in a public issue, pull request,
-discussion, or Discord message.
+or discussion.
 
 Use GitHub's private
-[Report a vulnerability](https://github.com/JCodesMore/ai-website-cloner-template/security/advisories/new)
+[Report a vulnerability](https://github.com/Ngln01ennn/ai-website-cloner/security/advisories/new)
 form instead. Include, when available:
 
 - A clear description of the vulnerability and its potential impact
@@ -26,9 +26,10 @@ form instead. Include, when available:
 We will acknowledge the report as soon as practical, investigate it, and
 coordinate with you before any public disclosure.
 
-If the private form is unavailable, you may use the
-[Discord community](https://discord.gg/hrTSX5yTpB) only to ask a maintainer for
-a private contact method. Do not post vulnerability details there.
+If the private form is unavailable, open an
+[issue](https://github.com/Ngln01ennn/ai-website-cloner/issues/new/choose) that
+only asks the maintainer for a private contact method. Do not post vulnerability
+details there.
 
 ## Scope
 
