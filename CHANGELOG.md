@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- README, setup prompt, "Use this template" buttons, `package.json`, contributing, security and issue links now point at this copy, [Ngln01ennn/ai-website-cloner](https://github.com/Ngln01ennn/ai-website-cloner). A "Based on" line keeps the credit to JCodesMore's original template (MIT).
+- The README has a "Before you start" section: Node.js, Git, installing an agent CLI, signing in or adding a model key, enabling browser access, and Windows notes.
+
+### Removed
+- Upstream's Discord, sponsor banner, GitHub Sponsors button, Trendshift, star and Star History badges, which all pointed at the original template.
+
 ## [0.6.2] - 2026-11-25
 
 ### Security

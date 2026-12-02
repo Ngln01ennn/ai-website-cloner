@@ -1,17 +1,20 @@
 {
-  "name": "ai-website-clone-template",
+  "name": "ai-website-cloner",
   "version": "0.6.2",
   "private": true,
   "description": "Clone any website into a clean, modern Next.js codebase using AI coding agents",
-  "author": "JCodesMore",
+  "author": "N01ennn (https://github.com/Ngln01ennn)",
+  "contributors": [
+    "JCodesMore (https://github.com/JCodesMore), author of the original ai-website-cloner-template"
+  ],
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/JCodesMore/ai-website-cloner-template.git"
+    "url": "https://github.com/Ngln01ennn/ai-website-cloner.git"
   },
-  "homepage": "https://github.com/JCodesMore/ai-website-cloner-template",
+  "homepage": "https://github.com/Ngln01ennn/ai-website-cloner#readme",
   "bugs": {
-    "url": "https://github.com/JCodesMore/ai-website-cloner-template/issues"
+    "url": "https://github.com/Ngln01ennn/ai-website-cloner/issues"
   },
   "keywords": [
     "claude-code",

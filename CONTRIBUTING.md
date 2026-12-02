@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for your interest in improving the **AI Website Cloner Template**! This guide covers how to contribute to the template itself.
+Thanks for your interest in improving the **AI Website Cloner** (based on [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template))! This guide covers how to contribute to the template itself.
 
 > **Note:** This repository is a *template*. If you just want to clone a website, don't open a PR here — click **Use this template** to make your own copy and work there (see the [README](README.md#quick-start)). Pull requests should improve the template: the `/clone-website` skill, support for the four documented agents, the scaffold, or the docs.
 
@@ -11,15 +11,15 @@ Thanks for your interest in improving the **AI Website Cloner Template**! This g
 - **Fix bugs** in the Next.js scaffold
 - **Improve documentation** — the README, `AGENTS.md`, or the skill references
 
-Browse the [open issues](https://github.com/JCodesMore/ai-website-cloner-template/issues) for something to pick up. For substantial or potentially breaking changes, consider opening an issue first so we can align on the approach before significant work begins.
+Browse the [open issues](https://github.com/Ngln01ennn/ai-website-cloner/issues) for something to pick up. For substantial or potentially breaking changes, consider opening an issue first so we can align on the approach before significant work begins.
 
 ## Development setup
 
 **Prerequisites:** [Node.js](https://nodejs.org/) 24+.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/ai-website-cloner-template.git
-cd ai-website-cloner-template
+git clone https://github.com/YOUR-USERNAME/ai-website-cloner.git
+cd ai-website-cloner
 npm ci
 ```
 
@@ -46,4 +46,4 @@ Edit the canonical skill and its references directly. There is no generation or 
 
 ## Questions
 
-Ask in the [Discord community](https://discord.gg/hrTSX5yTpB) — happy to help you get started.
+[Open an issue](https://github.com/Ngln01ennn/ai-website-cloner/issues/new/choose) — happy to help you get started.

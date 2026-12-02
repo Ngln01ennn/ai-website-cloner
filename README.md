@@ -1,27 +1,20 @@
 <div align="center">
 
-# AI Website Cloner Template
+# AI Website Cloner
 
-### Clone any website with one command
+### Clone a website with your AI coding agent
 
-Give your AI coding agent a URL and watch it recreate the website as a clean Next.js app.
+Give your agent a URL and it rebuilds the page as a clean Next.js app you can edit.
 
 **Best results with [Claude Code](https://docs.anthropic.com/en/docs/claude-code) + Opus 5.5. Also supports Codex, Cursor, and OpenCode.**
 
-[![Use this template](https://img.shields.io/badge/Use_this_template-Create_your_copy-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JCodesMore/ai-website-cloner-template/generate) [![Discord](https://img.shields.io/badge/Join_the_community-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/hrTSX5yTpB)
+[![Use this template](https://img.shields.io/badge/Use_this_template-Create_your_copy-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ngln01ennn/ai-website-cloner/generate) [![Stuck at setup?](https://img.shields.io/badge/Stuck_at_setup%3F-Ask_here-5865F2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ngln01ennn/ai-website-cloner/issues/new/choose)
 
-[Quick Start](#quick-start) · [Watch Demo](#demo) · [Supported Platforms](#supported-platforms)
+[Before you start](#before-you-start) · [Quick Start](#quick-start) · [Watch Demo](#demo) · [Windows notes](#windows-notes)
 
-<a href="https://github.com/JCodesMore/ai-website-cloner-template/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License" /></a> <a href="https://github.com/JCodesMore/ai-website-cloner-template"><img src="https://img.shields.io/github/stars/JCodesMore/ai-website-cloner-template?style=flat" alt="Stars" /></a> <img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/JCodesMore/ai-website-cloner-template/badges/token-badge.json" alt="tokens" />
+<a href="https://github.com/Ngln01ennn/ai-website-cloner/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License" /></a> <img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Ngln01ennn/ai-website-cloner/badges/token-badge.json" alt="tokens" />
 
-  <a href="https://trendshift.io/repositories/24302?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-24302" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/24302" alt="JCodesMore%2Fai-website-cloner-template | Trendshift" width="250" height="55" /></a> <a href="https://www.star-history.com/jcodesmore/ai-website-cloner-template/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/badge?repo=JCodesMore/ai-website-cloner-template&amp;theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/badge?repo=JCodesMore/ai-website-cloner-template" /><img alt="Star History Global Rank" src="https://api.star-history.com/badge?repo=JCodesMore/ai-website-cloner-template" width="216" height="55" /></picture></a>
-
-<br />
-<sub><strong>SPONSORED BY</strong></sub>
-<br /><br />
-<a href="https://www.swiftproxy.net/?ref=JCodesMore"><img src="docs/assets/sponsors/swiftproxy-banner.webp" alt="Swiftproxy residential proxies for inspecting websites from 195+ locations" width="680" /></a>
-<br />
-<sub>Inspect and compare websites from any region with rotating or static residential IPs in 195+ locations, over HTTP(S) and SOCKS5. Free testing, plus 10% off with code <code>PROXY90</code>. <a href="https://www.swiftproxy.net/?ref=JCodesMore">Try&nbsp;Swiftproxy&nbsp;→</a></sub>
+<sub>Maintained by [N01ennn](https://github.com/Ngln01ennn). Based on [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) by JCodesMore, used under the MIT License.</sub>
 
 </div>
 
@@ -31,37 +24,116 @@ Give your AI coding agent a URL and watch it recreate the website as a clean Nex
 
 [![Watch the demo](docs/design-references/comparison.png)](https://youtu.be/O669pVZ_qr0)
 
-> Click the image above to watch the full demo on YouTube.
+> Click the image above to watch the demo of the original template on YouTube (by JCodesMore).
+
+## Before you start
+
+You need five things on your computer. Set them up once; it usually takes 10–20 minutes. On Windows, read the [Windows notes](#windows-notes) first.
+
+1. **Node.js 24 or newer.** Install it from [nodejs.org](https://nodejs.org/) (Windows: `winget install OpenJS.NodeJS.LTS`). Check with `node -v`.
+2. **Git.** Install it from [git-scm.com](https://git-scm.com/downloads) (Windows: `winget install Git.Git`). Check with `git --version`.
+3. **An AI coding agent you can run in a terminal.** We recommend Claude Code:
+
+   ```bash
+   # macOS, Linux or WSL
+   curl -fsSL https://claude.ai/install.sh | bash
+   ```
+
+   ```powershell
+   # Windows PowerShell
+   irm https://claude.ai/install.ps1 | iex
+   ```
+
+   Check with `claude --version`. Using another agent? Install it from its own page: [Codex CLI](https://github.com/openai/codex), [OpenCode](https://opencode.ai/), [Cursor](https://cursor.com/).
+
+4. **A signed-in account or a model key.** The template is free, but the agent needs model access: a paid plan or API credits from its provider. For Claude Code, run `claude` and follow the sign-in: use a Claude subscription, or an Anthropic Console account billed per use (or set `ANTHROPIC_API_KEY`). Codex signs in with ChatGPT or an `OPENAI_API_KEY`. Check current prices on the provider's site before you start.
+5. **Browser access for the agent.** The agent has to open the website and take screenshots to copy it. Have Google Chrome installed, then add the [Playwright MCP](https://github.com/microsoft/playwright-mcp) browser tool:
+
+   ```bash
+   # macOS, Linux or WSL
+   claude mcp add playwright -- npx @playwright/mcp@latest
+   ```
+
+   ```powershell
+   # Windows PowerShell (native Windows needs the cmd /c wrapper)
+   claude mcp add playwright -- cmd /c npx @playwright/mcp@latest
+   ```
+
+   Check it: start `claude`, type `/mcp` and look for `playwright` as connected, then ask *"Open https://example.com and take a screenshot."* In Codex, Cursor or OpenCode, add the same Playwright MCP server in the agent's MCP settings.
+
+Stuck on any step? [Open a "Stuck at setup" issue](https://github.com/Ngln01ennn/ai-website-cloner/issues/new/choose) and say which step and what you saw.
 
 ## Quick Start
 
-### 1. Set up your project
+### 1. Get the project
 
-**Recommended: ask your agent.** Paste this into Codex, Claude Code, or your coding agent:
+**Recommended: ask your agent.** Start your agent (`claude`) and paste this:
 
 ```text
-Set up https://github.com/JCodesMore/ai-website-cloner-template
+Set up https://github.com/Ngln01ennn/ai-website-cloner
 as a standalone project in a new folder on my computer.
 Ask me where to put it. Clone the repository, remove its origin remote,
-install dependencies, and run npm run check. Leave it ready for me
+install dependencies with npm ci, and run npm run check. Leave it ready for me
 to clone a website.
+```
+
+**Or do it yourself in a terminal:**
+
+```bash
+git clone https://github.com/Ngln01ennn/ai-website-cloner.git my-clone
+cd my-clone
+npm ci
+npm run check
 ```
 
 **Or create your own GitHub repository:**
 
-[![Use this template](https://img.shields.io/badge/Use_this_template-Create_your_copy-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JCodesMore/ai-website-cloner-template/generate)
+[![Use this template](https://img.shields.io/badge/Use_this_template-Create_your_copy-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ngln01ennn/ai-website-cloner/generate)
 
-Give it a name and click **Create repository**. Then give your agent the new repository's link and ask it to clone it onto your computer, install dependencies, and run `npm run check`.
+Give it a name and click **Create repository**. Then clone your new repository onto your computer, run `npm ci`, and run `npm run check`.
+
+`npm run check` should end without errors. That means the project is ready.
 
 ### 2. Clone a website
 
-Open the project in your agent with browser access enabled. In Claude Code or Cursor, run:
+Open a terminal in the project folder and start your agent with browser access (see [Before you start](#before-you-start), step 5):
+
+```bash
+cd my-clone
+claude
+```
+
+In Claude Code or Cursor, run:
 
 ```text
 /clone-website https://example.com
 ```
 
-Replace the URL with the website you want to recreate. Once it's built, ask your agent for any changes you want.
+In Codex or OpenCode, ask: *"Use the clone-website skill to clone https://example.com"*.
+
+Replace the URL with a website you own or are allowed to copy. The agent inspects it, builds it, compares it with the original, and runs the final check. That can take a while for a big page; start with a simple one.
+
+### 3. Look at your clone
+
+```bash
+npm run dev
+```
+
+Open http://localhost:3000 in your browser. Before cloning you see a "Clone target not yet built" page; after cloning you see your copy. Ask your agent for any changes you want.
+
+### 4. Tell us it worked
+
+Finished your first clone? [Open a "My first clone" issue](https://github.com/Ngln01ennn/ai-website-cloner/issues/new/choose). It takes a minute and helps the next person.
+
+*Coming soon: each cloned site in its own folder, so one project can hold several clones.*
+
+## Windows notes
+
+- Use **PowerShell** or **Windows Terminal**. After installing Node.js, Git or Claude Code, close and reopen the terminal so the new commands are found.
+- If PowerShell says *"running scripts is disabled on this system"* when you run `npm` or `npx`, run this once: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`.
+- Claude Code on Windows needs [Git for Windows](https://git-scm.com/downloads/win) (step 2). WSL works too; then follow the macOS/Linux commands inside WSL.
+- MCP servers started with `npx` need the `cmd /c` wrapper on native Windows, as shown in step 5.
+- Keep the project in a short path without spaces, such as `C:\dev\my-clone`, to avoid long-path errors in `node_modules`.
 
 ## Supported Platforms
 
@@ -74,8 +146,7 @@ Replace the URL with the website you want to recreate. Once it's built, ask your
 
 ## Prerequisites
 
-- [Node.js](https://nodejs.org/) 24+
-- An AI coding agent (see [Supported Platforms](#supported-platforms))
+See [Before you start](#before-you-start): Node.js 24+, Git, an AI coding agent with model access, and browser access for the agent.
 
 ## Tech Stack
 
@@ -152,13 +223,8 @@ docker compose up dev --build # run the app in dev mode on port 3001
 
 The project keeps one portable Agent Skill at `.agents/skills/clone-website/`. Codex, Cursor, and OpenCode read it directly. Claude Code uses the small command bridge at `.claude/commands/clone-website.md` so `/clone-website` and its arguments continue to work without exposing a duplicate skill to the other agents.
 
-## Star History
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JCodesMore/ai-website-cloner-template/charts/star-history-dark.svg" />
-  <img alt="Star History Chart" src="https://raw.githubusercontent.com/JCodesMore/ai-website-cloner-template/charts/star-history.svg" />
-</picture>
-
 ## License
 
-MIT
+MIT. See [LICENSE](LICENSE).
+
+Based on [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template), copyright (c) 2025 JCodesMore, under the MIT License. Changes in this copy are by N01ennn.
