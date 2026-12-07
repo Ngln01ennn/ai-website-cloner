@@ -134,6 +134,7 @@ CLAUDE.md           # Claude Code config (imports AGENTS.md)
 ## Commands
 
 ```bash
+npm run doctor # Check Node, Git, agent CLI, and Claude Playwright MCP (read-only)
 npm run dev    # Start dev server
 npm run build  # Production build
 npm run lint   # ESLint check
