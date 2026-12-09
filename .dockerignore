@@ -15,9 +15,16 @@ dist
 .gitignore
 
 # Environment files (pass via docker-compose env_file or runtime env vars)
-.env
-.env.local
-.env.*.local
+.env*
+**/.env*
+
+# Package registry credentials and browser authentication state
+.npmrc*
+**/.npmrc*
+playwright/.auth
+**/playwright/.auth
+.auth
+**/.auth
 
 # Editor / OS
 .vscode
