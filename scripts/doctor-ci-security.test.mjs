@@ -2,7 +2,8 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 
-const workflow = readFileSync(new URL("../.github/workflows/doctor.yml", import.meta.url), "utf8");
+const workflow = readFileSync(new URL("../.github/workflows/doctor.yml", import.meta.url), "utf8")
+  .replace(/\r\n/g, "\n");
 
 test("doctor workflow is compatible with the repository-wide immutable-action policy", () => {
   const references = [...workflow.matchAll(/^\s*-\s*uses:\s*([^\s#]+)/gm)].map((match) => match[1]);
