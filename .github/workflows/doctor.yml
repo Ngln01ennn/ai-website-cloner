@@ -1,0 +1,42 @@
+name: Setup doctor
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  doctor:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            shell: bash
+          - os: macos-latest
+            shell: bash
+          - os: windows-latest
+            shell: pwsh
+          - os: windows-latest
+            shell: cmd
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 5
+    defaults:
+      run:
+        shell: ${{ matrix.shell }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: 24
+      # No npm ci required: doctor and its tests use Node built-ins only.
+      - name: Test preflight and real CLI shims
+        run: node --test scripts/doctor.test.mjs scripts/doctor-ci-security.test.mjs
+      - name: Smoke-test npm entry point (missing prerequisites are expected)
+        run: node scripts/doctor-smoke.mjs
